@@ -14,7 +14,7 @@ author:
 # Plex AI setup
 
 ## Instructions
-Use this guide when a user wants to configure [Plex](https://github.com/pnetcloud/plex-ai) by [pNet](https://pnet.cloud/) for a trusted Codex project or verify an existing installation. This entry is a setup guide. The upstream portable skill supplies the coordinator, Python resolver and team definitions.
+Use this guide when a user wants to configure [Plex](https://github.com/pnetcloud/plex-ai) by [pNet](https://pnet.cloud/projects/plex-ai) for a trusted Codex project or verify an existing installation. This entry is a setup guide. The upstream portable skill supplies the coordinator, Python resolver and team definitions.
 
 Confirm the project root, Python 3.11 or later and access to Codex with native subagent support. Check for an existing Plex plugin, a local Plex skill and a project preset. If Plex is already present, preserve the current installation method and skip extraction. For inspection requests, report what is installed without writing files.
 
